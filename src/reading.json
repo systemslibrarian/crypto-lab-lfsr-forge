@@ -1,0 +1,18 @@
+[
+  {
+    "citation": "Y. Nir, A. Langley. ChaCha20 and Poly1305 for IETF Protocols. RFC 8439, 2018.",
+    "doi": "10.17487/RFC8439",
+    "catalogId": "CL18605",
+    "checkedUtc": "2026-12-21",
+    "label": "ChaCha20 control",
+    "note": "The defining ChaCha20 specification for the separate control construction."
+  },
+  {
+    "label": "SHA-2 component",
+    "citation": "National Institute of Standards and Technology (US). Secure Hash Standard (SHS). FIPS 180-4, NIST, 2015.",
+    "doi": "10.6028/NIST.FIPS.180-4",
+    "catalogId": "CL18621",
+    "checkedUtc": "2026-12-21",
+    "note": "The defining SHA-256 and SHA-512 function specification for the hash component."
+  }
+]
