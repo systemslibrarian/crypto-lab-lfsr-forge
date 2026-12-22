@@ -12,6 +12,8 @@ Panel 08 executes a cube sum and superpoly recovery on a separate three-secret/f
 
 Panel 09 is a separately labeled historical A5/1 lesson, tied to the reverse-engineered Briceno–Goldberg–Wagner (BGW) definition rather than presented as a modern design. It reproduces the published Kc/COUNT test vector and two consecutive 114-bit bursts, with derived post-key, post-COUNT, and post-100 register checkpoints, then asks the learner to predict a pre-clock majority decision beside a counterfactual regular step. Its second exercise receives an extraordinarily privileged leak of 52 exact bits from one post-100 keystream-start state and enumerates the other 12 state bits; this bounded adaptation is neither a published A5/1 attack nor session-key recovery.
 
+In the Challenge below the nine panels, students write their own attack in Python. The program receives the first output bits of a hidden generator and must predict the next 64. The first exercise uses one hidden register, and the second uses the Geffe generator, where the program that wins the first exercise fails.
+
 The app is a static Vite/TypeScript frontend. All states and generated bits remain in browser memory; there is no backend, account, storage of session secrets, or telemetry. Hiding a challenge from the interface is an experimental boundary, not protection from a browser owner using developer tools.
 
 ## Exhibits
@@ -26,8 +28,26 @@ The app is a static Vite/TypeScript frontend. All states and generated bits rema
 7. **Audit a Boolean combiner:** edit all 16 outputs of a four-input truth table and inspect exact ANF, Walsh, balance, nonlinearity, correlation-immunity, resiliency, restriction, and annihilator results. Then run parity recurrence fitting, an order-two pair scan against a first-order-resilient function, and a single-register scan against a function with algebraic immunity two. Worker inputs remain public-only and hidden states are compared separately.
 8. **Recover a superpoly:** evaluate every assignment of four two-variable public cubes against an explicit degree-four oracle, recover their superpolys by a Möbius transform, and reject the valid C34 cube from the affine solve because its superpoly is quadratic. Three independent equations filter 8 → 4 → 2 → 1 toy-key candidates; four held-out public rows and a controller comparison then confirm the frozen candidate. Dropping C24 remains ambiguous, while flipping C13's sum produces a wrong candidate that the held-outs reject.
 9. **Clock historical A5/1:** zero three distinct 19/22/23-bit registers, load the first displayed Kc byte first with each byte least-significant bit first, load the 22-bit COUNT least-significant bit first, and perform 100 output-disabled majority clocks. Predict which registers advance from their pre-clock control bits, execute clock-before-output, and compare a copied counterfactual regular step. Then enumerate all 4,096 completions of a 52-disclosed/12-hidden post-warm-up state against 32 aligned known-keystream bits, freeze the survivor, test 32 disjoint held-out bits, and compare the controller state separately. Executable ambiguity, wrong-clock-model, and corrupted-observation cases stop or reject rather than overclaim.
+10. **Challenge (Predict, Intermediate):** write a Python program that predicts the next 64 bits of a hidden generator, and measure how often it wins. See [Challenge: predict the next 64 bits](#challenge-predict-the-next-64-bits).
 
 The Geffe attack's public profile is R1 `1 + D + D^7`, R2 `1 + D^2 + D^11`, and R3 `1 + D + D^3 + D^4 + D^13`, with lengths 7/11/13. The measured periods are 127/2,047/8,191, and the full Geffe linear complexity is 233. The attacker receives a copied output prefix, public profile, and finite search budgets; it receives no hidden states or callable generator.
+
+## Challenge: predict the next 64 bits
+
+Students write a Python function `predict(scenario)` in the page, or on their own computer with the Python kit. `scenario.info()` returns the observed bits and the public facts. The function returns a list of 64 numbers, each 0 or 1. A game is won only when all 64 are the bits that the generator produces next. The page checks this by running the lab's own `generate()` or `geffeBits()` further. Every game draws new hidden values.
+
+| Exercise | The program receives | Hidden | Predicted result |
+| --- | --- | --- | --- |
+| Predict one hidden register | the first 64 output bits | a length between 24 and 32, and the taps | Berlekamp–Massey wins every game, because 64 bits are at least twice every allowed length |
+| Predict the Geffe generator | the first 300 output bits and the public taps | the first states of R1, R2 and R3 | the correlation attack should win every game; the calculated chance of losing one is below one in a million |
+
+- The starters answer with zeros and win no games. Random guessing wins with probability 2^-64.
+- In the first exercise, a program can also try every set of taps one by one. It has time only for the shortest registers. In a test in the page it won 4 of 20 games. Other fast ways to find the recurrence, for example solving the linear equations for the taps, win every game as Berlekamp–Massey does.
+- The control for the first exercise fits only 24 of the 64 bits. It finds a register that is too short and loses.
+- The control for the second exercise is the program that wins the first one, without any change. The shortest single register for the Geffe output has length 233, so Berlekamp–Massey needs 466 observed bits. It has 300 and loses. This is a statement about that program. A program may also use the public taps, for example to simulate its own Geffe generator and to learn the register of length 233 from it. Then 300 observed bits are enough.
+- A register is drawn again when a shorter register gives the same bits, or when its bits repeat with a period below 64. So copying the observed bits never wins in the first exercise.
+
+The Python kit, `lfsr-forge-python-kit.zip`, contains the same two games, the starters, the solutions and a short guide. It needs Python 3.10 or newer and nothing else. Its source is in `python/`. The shared student panel comes from [Hidden Bit](https://github.com/systemslibrarian/crypto-lab-hidden-bit). Python runs in the browser with Pyodide and is loaded only when a student starts the first run.
 
 ## When to Use It
 
@@ -114,6 +134,8 @@ Trivium faults, six Boolean-analysis faults, six cube-analysis faults, and ten h
 successful changed build, named assertion failure, exact restored build and
 passing owning test. Served JavaScript and workers are SHA-256 checked so stale
 assets cannot count as mutation evidence. The workflow reruns all 33 cases rather than trusting earlier evidence in `docs/mutation-results.json`.
+
+The Challenge adds 11 unit tests in `src/challenge/next-bits.test.ts`, 12 tests of the Python kit in `python/tests/` and 12 browser tests in `e2e/challenge.spec.ts`. The accessibility walk also visits a finished and a stopped Challenge at each width. `python/fixtures/next-bits.json` holds expected values that were computed with the separate `galois` package, and both the page's game and the kit must reproduce them. `npm test` runs the Python tests and all unit tests. `npm run test:challenge-mutations` puts 42 deliberate mistakes into the rules of the Challenge, one at a time, and requires the named unit test to fail for each. Its results are in `mutation-evidence-challenge.json`.
 
 The CI workflow runs unit tests, builds the production bundle, runs the concrete mutation gate, and then runs the browser/accessibility gate before uploading the Pages artifact. It also gates pull requests, groups minor/patch dependency updates, auto-merges only gate-passing Dependabot PRs, and dispatches the same deployment workflow after a token-authored merge. GitHub Pages must use the **GitHub Actions** source.
 

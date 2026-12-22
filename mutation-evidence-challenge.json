@@ -1,0 +1,262 @@
+{
+  "recordedAt": "2026-12-22T02:53:28.254Z",
+  "testFile": "src/challenge/next-bits.test.ts",
+  "sourceSha256": "95b7478f98990f6388da4a08b0357228cbcddbe32e6d3a351584733dbc664c44",
+  "baselineArtifactSha256": "0f0e994bbfb8f94272cfff4f5ab5e2daf6cfa20ca68539a65ee90fb595454451",
+  "restoredArtifactSha256": "0f0e994bbfb8f94272cfff4f5ab5e2daf6cfa20ca68539a65ee90fb595454451",
+  "mutations": [
+    {
+      "name": "one wrong bit is forgiven",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "afe86d32dd6ae48300eae0eed6f15febf401d988a5ea44654bf478edae344453",
+      "failedTest": "counts a prediction only when all 64 bits are right"
+    },
+    {
+      "name": "only the first 63 bits are compared",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "6f1b3d003956bde92ae4a20653dc0fa51f08e240d41dee72565e7d08c7b35507",
+      "failedTest": "counts a prediction only when all 64 bits are right"
+    },
+    {
+      "name": "the first bit is not compared",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "a2653e26151e37f7b10c94fd98ddb1825ffa5a22238cce9836a7084fbd62fa1d",
+      "failedTest": "counts a prediction only when all 64 bits are right"
+    },
+    {
+      "name": "the answer is compared with the observed bits",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "7252ae733f6da82c5b0b117066063067cc708a2bfc02a7e06b0eda8764360d98",
+      "failedTest": "reproduces the values that a separate tool computed"
+    },
+    {
+      "name": "the last wrong bit is reported as the first",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "911dbe2f24d1445c75196b2e6874adadd7a1e727db9c13fb1ea9299c0490390f",
+      "failedTest": "counts a prediction only when all 64 bits are right"
+    },
+    {
+      "name": "wrong bits are counted as right",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "162483de6b88bdc4f899ef37b1a970ae9e09fa51a6ac52d2c36627be6ba56f12",
+      "failedTest": "explains a win and a loss in plain words"
+    },
+    {
+      "name": "a near miss is explained as a win",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "82a4ff62680d9b127847f379202b49e448b10c2eb67381c58e966dfa477d0206",
+      "failedTest": "explains a win and a loss in plain words"
+    },
+    {
+      "name": "the answer is checked against another hidden generator",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "756bbe295d0610e5aa1ddc835ef99b596d304201d75e909c42b27f436485d5e4",
+      "failedTest": "is won in fresh games by the attacks of panels 03 and 05, and never by the controls"
+    },
+    {
+      "name": "fewer bits to predict",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "b3dd0ec0c9fa3241871a47e01fd08d2137bb323dd73c88500e15d19c25008300",
+      "failedTest": "pins the sizes, the free info calls and the facts that each exercise discloses"
+    },
+    {
+      "name": "too few observed bits of the single register",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "c751c1aa9d72b3dc3ae4e6ce2ff29da98ed8e3deec28b81f92258fe709bd6b76",
+      "failedTest": "pins the sizes, the free info calls and the facts that each exercise discloses"
+    },
+    {
+      "name": "enough Geffe bits for the first program",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "34675fb5fc1d0e293ed3468c3922219aec70ecadbc0b8a0f6363a4b979885727",
+      "failedTest": "pins the sizes, the free info calls and the facts that each exercise discloses"
+    },
+    {
+      "name": "short registers that can be searched",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "12bbf4d44251d31403b8ccbdc84a829955f4d6ca5ecf51cb2734a3b8bad93051",
+      "failedTest": "pins the sizes, the free info calls and the facts that each exercise discloses"
+    },
+    {
+      "name": "registers longer than the page says",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "d9b43b5f28b4e2953b6c612ce7c2e725fa51b4606c6093028451bdd9e024b872",
+      "failedTest": "pins the sizes, the free info calls and the facts that each exercise discloses"
+    },
+    {
+      "name": "more free calls than the page says",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "3841b4ef4cfc0c8370f810416eef16d2a18c548d667cd245210cddb2419c38e9",
+      "failedTest": "pins the sizes, the free info calls and the facts that each exercise discloses"
+    },
+    {
+      "name": "the limit on info() is not applied",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "ce0a7deffa90fa3ddea5198c9eac85407e12d3e43d72ba0e6ed644c539d4bbaa",
+      "failedTest": "stops the game on a wrong answer shape, an argument to info() or too many calls"
+    },
+    {
+      "name": "every register has the same length",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "8a895bce26aa407ae7722f826194422ada40b361bdb6ce09aeb2e197f15d9beb",
+      "failedTest": "draws a new length, new taps and a new nonzero state for every register"
+    },
+    {
+      "name": "the longest register is never drawn",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "a47349d689ee4155e7110ac56a6990a206dc6b2e75c6a5fb7505eadf04777180",
+      "failedTest": "draws a new length, new taps and a new nonzero state for every register"
+    },
+    {
+      "name": "every register has the same taps",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "64b3883ebb42965153a7ce48b9d5d6fd86dbd16b06df35e24014f62003d442ab",
+      "failedTest": "draws a new length, new taps and a new nonzero state for every register"
+    },
+    {
+      "name": "every register starts in the same state",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "87c99777da882fcefccbcf4660973603a0743cbe7be76c8ce3694d194634a34a",
+      "failedTest": "draws a new length, new taps and a new nonzero state for every register"
+    },
+    {
+      "name": "a register is not checked before it is used",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "18e3fc7f8175fbe519f7ec9fbf7666d73680183dec1b04c9577533f1b893240c",
+      "failedTest": "draws a new length, new taps and a new nonzero state for every register"
+    },
+    {
+      "name": "every Geffe state is the same",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "d016412c539b910b02f581d3e0767e816010296512285312c0b54240e3abbf8d",
+      "failedTest": "draws three new states for every Geffe game"
+    },
+    {
+      "name": "R1 starts in a fixed state",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "cfeca7a1b222af5ef332d81932513518b658333a6db90a95f94d7f0e6314b823",
+      "failedTest": "draws three new states for every Geffe game"
+    },
+    {
+      "name": "R2 starts in a fixed state",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "df4102609c07f6e03beb871cda677d8f3ae523588b223ea9ca78514b7e034685",
+      "failedTest": "draws three new states for every Geffe game"
+    },
+    {
+      "name": "R3 starts in a fixed state",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "6794bf782f14f7a2a60d2e7f2a828d20409b1b8e1ee02d5cb81276903bf900fc",
+      "failedTest": "draws three new states for every Geffe game"
+    },
+    {
+      "name": "a register that a shorter one replaces is used",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "600605df34e63a1468178503a91a63b2683e9aeae2c1763d3d62e9d30aa1ff5e",
+      "failedTest": "refuses a register that a shorter one replaces, and one whose bits repeat"
+    },
+    {
+      "name": "a register whose bits repeat is used",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "a997c6e29f33edb2d8d20087e989a70e21b6c427e7924ae59bb3f131b128e9b2",
+      "failedTest": "refuses a register that a shorter one replaces, and one whose bits repeat"
+    },
+    {
+      "name": "only the longest repeat is looked for",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "227f869863b5be50cd188907270928a9fee7c601f71bd5ed8789923ca41b61d0",
+      "failedTest": "refuses a register that a shorter one replaces, and one whose bits repeat"
+    },
+    {
+      "name": "the bits to predict are given away",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "ed4a805849a01c6cd5d9c0ba99b19bd3255eda1f9ce61fdfbae19399f4e5d0ca",
+      "failedTest": "pins the sizes, the free info calls and the facts that each exercise discloses"
+    },
+    {
+      "name": "the longest length is wrong",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "4bdccbb0da97f87cc4edd0303ba6b299b5993c5e3ad97ba4ffa84da8429a0fa4",
+      "failedTest": "pins the sizes, the free info calls and the facts that each exercise discloses"
+    },
+    {
+      "name": "the real length is given away",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "3c8c2d8fd01291849d810f3855c3beb3c9af51952b4162ac8c0ae905dd4055d7",
+      "failedTest": "pins the sizes, the free info calls and the facts that each exercise discloses"
+    },
+    {
+      "name": "the state of R2 is given away",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "36eb362d2ee8f9bc52c8549655bf26c3c720383d7d4bcad32d237573526885e0",
+      "failedTest": "pins the sizes, the free info calls and the facts that each exercise discloses"
+    },
+    {
+      "name": "the public taps are mixed up",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "9430b0b45eb81a98599b1399ae0a9d648c3e1a5c69ff7d48dfa265981f1fe6ed",
+      "failedTest": "pins the sizes, the free info calls and the facts that each exercise discloses"
+    },
+    {
+      "name": "the constant term is listed as a tap",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "10617c2ec9e73c269b89f41b671077f72f7da136d8771fe61cac72d21d69a7d3",
+      "failedTest": "reproduces the values that a separate tool computed"
+    },
+    {
+      "name": "text is accepted as an answer",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "e677ef610f11b639199cd8bdd6ae29f7b512ef2f8b2e53243a629772fb130b0c",
+      "failedTest": "stops the game on a wrong answer shape, an argument to info() or too many calls"
+    },
+    {
+      "name": "a short list is accepted",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "a0f5dd344f4f7a33e6e6bb723106a79ce13371150fe96285cd2466860b0647dd",
+      "failedTest": "stops the game on a wrong answer shape, an argument to info() or too many calls"
+    },
+    {
+      "name": "a long list is accepted",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "3f32477bb2fccb897241666f158cc9c13d543f65116c11aa8dfd9dc5dcb6943b",
+      "failedTest": "stops the game on a wrong answer shape, an argument to info() or too many calls"
+    },
+    {
+      "name": "any item counts as 0 or 1",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "3785c1f720476ede0b9157a59686a195fee9984f54dd8af1b4916b41479ad73c",
+      "failedTest": "stops the game on a wrong answer shape, an argument to info() or too many calls"
+    },
+    {
+      "name": "True counts as 1",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "8ba61228a4ee3167c4bc226b0734f7a61c2974ce9d6e638954931212627b526e",
+      "failedTest": "stops the game on a wrong answer shape, an argument to info() or too many calls"
+    },
+    {
+      "name": "info() accepts an argument",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "011b8553fbf1a897e6bfef1fea6d8ad0c7667778c27c5498bbba9e75d4d4b508",
+      "failedTest": "stops the game on a wrong answer shape, an argument to info() or too many calls"
+    },
+    {
+      "name": "the record shows the observed bits as the next bits",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "693d6c645839558e3c3d6f86fbded6329637a5820f3842e3e30be2f80ece76df",
+      "failedTest": "records the answer, the true bits and the secret only after the game"
+    },
+    {
+      "name": "the record mixes up the Geffe states",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "19005dce8e3607d9a4e3901deea9d5557682adab490c79915c081fac8941e3e2",
+      "failedTest": "records the answer, the true bits and the secret only after the game"
+    },
+    {
+      "name": "the record leaves out the secret",
+      "file": "src/challenge/next-bits.ts",
+      "artifactSha256": "ec9f416d68130e6385fe6ac8901efcc3b83a4745a6d7013e4dff4ea1b4959ba4",
+      "failedTest": "records the answer, the true bits and the secret only after the game"
+    }
+  ],
+  "allKilled": true
+}

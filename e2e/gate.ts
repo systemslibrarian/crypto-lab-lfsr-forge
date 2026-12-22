@@ -141,3 +141,18 @@ export async function driveA51(page: Page): Promise<void> {
   await page.locator('#a51-failures-card > details > summary').click()
   await scan(page, 'A5/1 ambiguity, wrong-model, corruption, sources, and limits')
 }
+
+/** The Challenge with every folded part open: a finished batch, then a run that stopped on an error. */
+export async function driveChallenge(page: Page): Promise<void> {
+  for (const summary of await page.locator('#challenge summary:visible').all()) await summary.click()
+  await page.locator('#student-exercise').selectOption('lfsr-geffe')
+  await page.locator('#student-load-worked').click()
+  await page.locator('#student-run').click()
+  await expect(page.locator('#student-state')).toHaveAttribute('data-state', 'complete', { timeout: 120_000 })
+  await expect(page.locator('#student-wins')).toHaveText('10')
+  await scan(page, 'Challenge result')
+  await page.locator('#student-code').fill('def predict(scenario) -> list[int]:\n    raise RuntimeError("stopped on purpose")\n')
+  await page.locator('#student-run').click()
+  await expect(page.locator('#student-state')).toHaveAttribute('data-state', 'error', { timeout: 120_000 })
+  await scan(page, 'Challenge error')
+}

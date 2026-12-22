@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test'
-import { boot, driveA51, driveBoolean, driveCube, driveTrivium, NARROW, scan, watchPageErrors } from './gate'
+import { boot, driveA51, driveBoolean, driveChallenge, driveCube, driveTrivium, NARROW, scan, watchPageErrors } from './gate'
 
 for (const width of [1280, NARROW.width]) {
   test(`WCAG 2.1 A/AA across the nine panels at ${width}px`, async ({ page }) => {
@@ -30,6 +30,7 @@ for (const width of [1280, NARROW.width]) {
     await driveBoolean(page)
     await driveCube(page)
     await driveA51(page)
+    await driveChallenge(page)
     expect(errors, errors.join('\n')).toEqual([])
   })
 }
@@ -42,5 +43,6 @@ test('Trivium, Boolean, cube, and historical A5/1 extensions accessibility at 32
   await driveBoolean(page)
   await driveCube(page)
   await driveA51(page)
+  await driveChallenge(page)
   expect(errors).toEqual([])
 })
