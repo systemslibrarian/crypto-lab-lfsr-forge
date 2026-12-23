@@ -100,15 +100,6 @@ npm run test:mutations
 
 Vite uses the GitHub Pages subpath `/crypto-lab-lfsr-forge/`. The development server prints its local URL.
 
-## Related Demos
-
-- [Drift Key](https://systemslibrarian.github.io/crypto-lab-drift-key/) uses BM on BCH syndromes over an extension field.
-- [Air Stream](https://systemslibrarian.github.io/crypto-lab-air-stream/) shows SNOW 3G and ZUC with additional structure; this attack is not claimed against them.
-- [Noise to Numbers](https://systemslibrarian.github.io/crypto-lab-noise-to-numbers/) statistically assesses an LFSR sample; this lab makes prediction explicit.
-- [Corrupted Oracle](https://systemslibrarian.github.io/crypto-lab-corrupted-oracle/) explores a different attacker-observation model.
-- [ChaCha20 Stream](https://systemslibrarian.github.io/crypto-lab-chacha20-stream/) shows a modern stream construction outside this attack scope.
-- [OTP Vault](https://systemslibrarian.github.io/crypto-lab-otp-vault/) shows why known keystream and key reuse matter for XOR encryption.
-
 ## Build & Verify
 
 The unit suite covers the published HAC Example 6.33 trace, an independent brute-force shortest-recurrence oracle on every binary sequence through eight bits, the primitive period registry, single-register recovery at the 24-bit target, the Geffe truth table and three periods, complexity 233, conditional R2 recovery, finite budgets, and cancellation. The browser suite drives rendered early success/failure, verdict retirement, a 300-to-364-bit retry, the negative-claim fixture, and WCAG 2.1 A/AA scans at desktop and 380px. The original 13 unit tests and six browser claims remain unchanged. Trivium adds 11 unit tests and five independent browser claims. Boolean analysis adds eight unit tests and three independent browser claims; one unit test checks production Walsh and ANF transforms against direct definitions for all 65,536 four-input functions. Cube analysis adds seven unit tests and two independent browser claims. Its references separately compute all 128 oracle inputs, cube sums, superpoly ANFs, survive/cancel/zero term partitions, ranks, candidate progression, held-out fingerprints, and malformed-input failures. Historical A5/1 adds nine unit tests and four independent browser claims covering the BGW vector, derived setup checkpoints, register presentation, clock-before-output interaction, masked worker boundary, exact candidate progression, held-out/controller verification, three failure cases, and result retirement. Accessibility walks include all nine panels at 1,280px and 380px plus a 320px extension pass, expanding reached A5/1 success and failure states at each width. `npm run test:a11y` runs all Playwright specs, including claims. Use `npm exec -- vitest list` for the current unit inventory and `npm exec -- playwright test --list` for the browser inventory.
@@ -153,9 +144,30 @@ The CI workflow runs unit tests, builds the production bundle, runs the concrete
 
 <!-- BEGIN GENERATED FURTHER READING -->
 
-- **ChaCha20 control.** Y. Nir, A. Langley. ChaCha20 and Poly1305 for IETF Protocols. RFC 8439, 2018. [doi:10.17487/RFC8439](https://doi.org/10.17487/RFC8439). The defining ChaCha20 specification for the separate control construction.
-- **SHA-2 component.** National Institute of Standards and Technology (US). Secure Hash Standard (SHS). FIPS 180-4, NIST, 2015. [doi:10.6028/NIST.FIPS.180-4](https://doi.org/10.6028/NIST.FIPS.180-4). The defining SHA-256 and SHA-512 function specification for the hash component.
+The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.
+
+- **Original Berlekamp–Massey paper.** J. L. Massey. Shift-register synthesis and BCH decoding. IEEE Transactions on Information Theory 15(1), 1969. [doi:10.1109/TIT.1969.1054260](https://doi.org/10.1109/TIT.1969.1054260). Shows that Berlekamp's decoding algorithm finds the shortest linear feedback shift register that generates a given finite sequence: the algorithm that Exhibits 02 and 03 step through and that wins the first Challenge exercise.
+- **Correlation attack on combining generators.** T. Siegenthaler. Decrypting a class of stream ciphers using ciphertext only. IEEE Transactions on Computers C-34(1), 1985. [doi:10.1109/TC.1985.1676518](https://doi.org/10.1109/TC.1985.1676518). Shows that a correlation between a nonlinear combiner's output and its registers cuts the number of trials needed to break it, and concludes that they must be uncorrelated: the idea behind the Geffe state recovery in Exhibit 05 and the second Challenge exercise.
+- **Fast correlation attacks.** W. Meier, O. Staffelbach. Fast correlation attacks on certain stream ciphers. Journal of Cryptology 1(3), 1989. [doi:10.1007/BF02252874](https://doi.org/10.1007/BF02252874). Introduces fast correlation attacks on register-based stream ciphers; Exhibit 07's scans try every state of tiny registers instead and make no claim about these faster attacks.
+- **Algebraic attacks on register-based stream ciphers.** N. T. Courtois, W. Meier. Algebraic attacks on stream ciphers with linear feedback. Advances in Cryptology – EUROCRYPT 2003, Springer, 2003. [doi:10.1007/3-540-39200-9_21](https://doi.org/10.1007/3-540-39200-9_21). Attacks stream ciphers with linear feedback by solving algebraic equations in the secret register state, the threat that Exhibit 07's degree, annihilator and algebraic-immunity checks measure.
+- **Original Trivium paper.** C. De Cannière. Trivium: A stream cipher construction inspired by block cipher design principles. Information Security (ISC 2006), Springer, 2006. [doi:10.1007/11836810_13](https://doi.org/10.1007/11836810_13). Builds a very simple synchronous stream cipher by replacing block cipher components with stream cipher ones: the Trivium whose 288-bit state Exhibit 06 steps, measures with Berlekamp–Massey and attacks without its initialization rounds.
+- **Original cube attack.** I. Dinur, A. Shamir. Cube attacks on tweakable black box polynomials. Advances in Cryptology – EUROCRYPT 2009, Springer, 2009. [doi:10.1007/978-3-642-01001-9_16](https://doi.org/10.1007/978-3-642-01001-9_16). Introduces the cube attack, which tweaks public inputs to solve for secret key bits, and recovers the key of Trivium reduced to 672, 735 and 767 initialization rounds; Exhibit 08 follows its definitions on a tiny toy oracle, not on Trivium.
+- **Real-time attack on A5/1.** A. Biryukov, A. Shamir, D. Wagner. Real time cryptanalysis of A5/1 on a PC. Fast Software Encryption (FSE 2000), Springer, 2001. [doi:10.1007/3-540-44706-7_1](https://doi.org/10.1007/3-540-44706-7_1). Describes a real-time attack on the GSM cipher A5/1 that runs on a single PC; Exhibit 09 takes its register and setup terminology from this paper, and its bounded 4,096-state completion is not this attack.
+- **Textbook chapter on LFSR stream ciphers.** A. J. Menezes, P. C. van Oorschot, S. A. Vanstone. Handbook of Applied Cryptography, chapter 6: Stream Ciphers. CRC Press, 1997. [doi:10.1201/9781439821916](https://doi.org/10.1201/9781439821916). Chapter 6 covers LFSRs, linear complexity, the Berlekamp–Massey algorithm and nonlinear combination generators such as the Geffe generator; the lab's unit tests replay its Example 6.33 trace.
 
 <!-- END GENERATED FURTHER READING -->
 
 The page and this list share `src/reading.json`. Run `npm run reading:write` in the application directory after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.
+
+## Related demos
+
+<!-- BEGIN GENERATED RELATED DEMOS -->
+
+- [Drift Key](https://systemslibrarian.github.io/crypto-lab-drift-key/)
+- [Air Stream](https://systemslibrarian.github.io/crypto-lab-air-stream/)
+- [Noise to Numbers](https://systemslibrarian.github.io/crypto-lab-noise-to-numbers/)
+- [Corrupted Oracle](https://systemslibrarian.github.io/crypto-lab-corrupted-oracle/)
+- [ChaCha20 Stream](https://systemslibrarian.github.io/crypto-lab-chacha20-stream/)
+- [OTP Vault](https://systemslibrarian.github.io/crypto-lab-otp-vault/)
+
+<!-- END GENERATED RELATED DEMOS -->

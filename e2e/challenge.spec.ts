@@ -12,7 +12,7 @@ const LAB = {
   level: 'Intermediate',
   kit: 'lfsr-forge-python-kit.zip',
   reading: '#further-reading',
-  readingItems: 2,
+  readingItems: 8,
   define: 'def predict(scenario) -> list[int]:',
   /** Programs that break a rule of the game, and words the error must contain. */
   misuse: [

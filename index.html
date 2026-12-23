@@ -32,14 +32,35 @@
 
 <section id="further-reading" aria-labelledby="further-reading-title">
     <h2 id="further-reading-title">Further reading</h2>
-    <p>Construction specifications and implementation references for the components named below.</p>
-    <ul>
-      <li><strong>ChaCha20 control.</strong> Y. Nir, A. Langley. ChaCha20 and Poly1305 for IETF Protocols. RFC 8439, 2018. <a href="https://doi.org/10.17487/RFC8439" target="_blank" rel="noopener noreferrer">doi:10.17487/RFC8439</a>. The defining ChaCha20 specification for the separate control construction.</li>
-      <li><strong>SHA-2 component.</strong> National Institute of Standards and Technology (US). Secure Hash Standard (SHS). FIPS 180-4, NIST, 2015. <a href="https://doi.org/10.6028/NIST.FIPS.180-4" target="_blank" rel="noopener noreferrer">doi:10.6028/NIST.FIPS.180-4</a>. The defining SHA-256 and SHA-512 function specification for the hash component.</li>
+    <p>The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.</p>
+    <ul role="list">
+      <li><strong>Original Berlekamp–Massey paper.</strong> J. L. Massey. Shift-register synthesis and BCH decoding. IEEE Transactions on Information Theory 15(1), 1969. <a href="https://doi.org/10.1109/TIT.1969.1054260" target="_blank" rel="noopener noreferrer">doi:10.1109/TIT.1969.1054260</a>. Shows that Berlekamp&#39;s decoding algorithm finds the shortest linear feedback shift register that generates a given finite sequence: the algorithm that Exhibits 02 and 03 step through and that wins the first Challenge exercise.</li>
+      <li><strong>Correlation attack on combining generators.</strong> T. Siegenthaler. Decrypting a class of stream ciphers using ciphertext only. IEEE Transactions on Computers C-34(1), 1985. <a href="https://doi.org/10.1109/TC.1985.1676518" target="_blank" rel="noopener noreferrer">doi:10.1109/TC.1985.1676518</a>. Shows that a correlation between a nonlinear combiner&#39;s output and its registers cuts the number of trials needed to break it, and concludes that they must be uncorrelated: the idea behind the Geffe state recovery in Exhibit 05 and the second Challenge exercise.</li>
+      <li><strong>Fast correlation attacks.</strong> W. Meier, O. Staffelbach. Fast correlation attacks on certain stream ciphers. Journal of Cryptology 1(3), 1989. <a href="https://doi.org/10.1007/BF02252874" target="_blank" rel="noopener noreferrer">doi:10.1007/BF02252874</a>. Introduces fast correlation attacks on register-based stream ciphers; Exhibit 07&#39;s scans try every state of tiny registers instead and make no claim about these faster attacks.</li>
+      <li><strong>Algebraic attacks on register-based stream ciphers.</strong> N. T. Courtois, W. Meier. Algebraic attacks on stream ciphers with linear feedback. Advances in Cryptology – EUROCRYPT 2003, Springer, 2003. <a href="https://doi.org/10.1007/3-540-39200-9_21" target="_blank" rel="noopener noreferrer">doi:10.1007/3-540-39200-9_21</a>. Attacks stream ciphers with linear feedback by solving algebraic equations in the secret register state, the threat that Exhibit 07&#39;s degree, annihilator and algebraic-immunity checks measure.</li>
+      <li><strong>Original Trivium paper.</strong> C. De Cannière. Trivium: A stream cipher construction inspired by block cipher design principles. Information Security (ISC 2006), Springer, 2006. <a href="https://doi.org/10.1007/11836810_13" target="_blank" rel="noopener noreferrer">doi:10.1007/11836810_13</a>. Builds a very simple synchronous stream cipher by replacing block cipher components with stream cipher ones: the Trivium whose 288-bit state Exhibit 06 steps, measures with Berlekamp–Massey and attacks without its initialization rounds.</li>
+      <li><strong>Original cube attack.</strong> I. Dinur, A. Shamir. Cube attacks on tweakable black box polynomials. Advances in Cryptology – EUROCRYPT 2009, Springer, 2009. <a href="https://doi.org/10.1007/978-3-642-01001-9_16" target="_blank" rel="noopener noreferrer">doi:10.1007/978-3-642-01001-9_16</a>. Introduces the cube attack, which tweaks public inputs to solve for secret key bits, and recovers the key of Trivium reduced to 672, 735 and 767 initialization rounds; Exhibit 08 follows its definitions on a tiny toy oracle, not on Trivium.</li>
+      <li><strong>Real-time attack on A5/1.</strong> A. Biryukov, A. Shamir, D. Wagner. Real time cryptanalysis of A5/1 on a PC. Fast Software Encryption (FSE 2000), Springer, 2001. <a href="https://doi.org/10.1007/3-540-44706-7_1" target="_blank" rel="noopener noreferrer">doi:10.1007/3-540-44706-7_1</a>. Describes a real-time attack on the GSM cipher A5/1 that runs on a single PC; Exhibit 09 takes its register and setup terminology from this paper, and its bounded 4,096-state completion is not this attack.</li>
+      <li><strong>Textbook chapter on LFSR stream ciphers.</strong> A. J. Menezes, P. C. van Oorschot, S. A. Vanstone. Handbook of Applied Cryptography, chapter 6: Stream Ciphers. CRC Press, 1997. <a href="https://doi.org/10.1201/9781439821916" target="_blank" rel="noopener noreferrer">doi:10.1201/9781439821916</a>. Chapter 6 covers LFSRs, linear complexity, the Berlekamp–Massey algorithm and nonlinear combination generators such as the Geffe generator; the lab&#39;s unit tests replay its Example 6.33 trace.</li>
     </ul>
   </section>
 
 <!-- END GENERATED FURTHER READING -->
+<!-- BEGIN GENERATED RELATED DEMOS -->
+
+<nav class="related-demos" aria-labelledby="related-demos-title">
+    <h2 id="related-demos-title">Related demos</h2>
+    <ul role="list">
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-drift-key/">Drift Key</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-air-stream/">Air Stream</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-noise-to-numbers/">Noise to Numbers</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-corrupted-oracle/">Corrupted Oracle</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-chacha20-stream/">ChaCha20 Stream</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-otp-vault/">OTP Vault</a></li>
+    </ul>
+  </nav>
+
+<!-- END GENERATED RELATED DEMOS -->
 
     <footer class="scripture-footer"><p>So whether you eat or drink or whatever you do, do it all for the glory of God. — 1 Corinthians 10:31</p></footer>
 

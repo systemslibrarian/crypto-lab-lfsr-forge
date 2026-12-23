@@ -1,18 +1,64 @@
 [
   {
-    "citation": "Y. Nir, A. Langley. ChaCha20 and Poly1305 for IETF Protocols. RFC 8439, 2018.",
-    "doi": "10.17487/RFC8439",
-    "catalogId": "CL18605",
-    "checkedUtc": "2026-12-21",
-    "label": "ChaCha20 control",
-    "note": "The defining ChaCha20 specification for the separate control construction."
+    "label": "Original Berlekamp–Massey paper",
+    "citation": "J. L. Massey. Shift-register synthesis and BCH decoding. IEEE Transactions on Information Theory 15(1), 1969.",
+    "doi": "10.1109/TIT.1969.1054260",
+    "checkedUtc": "2026-12-23",
+    "note": "Shows that Berlekamp's decoding algorithm finds the shortest linear feedback shift register that generates a given finite sequence: the algorithm that Exhibits 02 and 03 step through and that wins the first Challenge exercise."
   },
   {
-    "label": "SHA-2 component",
-    "citation": "National Institute of Standards and Technology (US). Secure Hash Standard (SHS). FIPS 180-4, NIST, 2015.",
-    "doi": "10.6028/NIST.FIPS.180-4",
-    "catalogId": "CL18621",
-    "checkedUtc": "2026-12-21",
-    "note": "The defining SHA-256 and SHA-512 function specification for the hash component."
+    "label": "Correlation attack on combining generators",
+    "citation": "T. Siegenthaler. Decrypting a class of stream ciphers using ciphertext only. IEEE Transactions on Computers C-34(1), 1985.",
+    "doi": "10.1109/TC.1985.1676518",
+    "catalogId": "CL27553",
+    "checkedUtc": "2026-12-23",
+    "note": "Shows that a correlation between a nonlinear combiner's output and its registers cuts the number of trials needed to break it, and concludes that they must be uncorrelated: the idea behind the Geffe state recovery in Exhibit 05 and the second Challenge exercise."
+  },
+  {
+    "label": "Fast correlation attacks",
+    "citation": "W. Meier, O. Staffelbach. Fast correlation attacks on certain stream ciphers. Journal of Cryptology 1(3), 1989.",
+    "doi": "10.1007/BF02252874",
+    "catalogId": "CL17466",
+    "checkedUtc": "2026-12-23",
+    "note": "Introduces fast correlation attacks on register-based stream ciphers; Exhibit 07's scans try every state of tiny registers instead and make no claim about these faster attacks."
+  },
+  {
+    "label": "Algebraic attacks on register-based stream ciphers",
+    "citation": "N. T. Courtois, W. Meier. Algebraic attacks on stream ciphers with linear feedback. Advances in Cryptology – EUROCRYPT 2003, Springer, 2003.",
+    "doi": "10.1007/3-540-39200-9_21",
+    "catalogId": "CL16342",
+    "checkedUtc": "2026-12-23",
+    "note": "Attacks stream ciphers with linear feedback by solving algebraic equations in the secret register state, the threat that Exhibit 07's degree, annihilator and algebraic-immunity checks measure."
+  },
+  {
+    "label": "Original Trivium paper",
+    "citation": "C. De Cannière. Trivium: A stream cipher construction inspired by block cipher design principles. Information Security (ISC 2006), Springer, 2006.",
+    "doi": "10.1007/11836810_13",
+    "catalogId": "CL28257",
+    "checkedUtc": "2026-12-23",
+    "note": "Builds a very simple synchronous stream cipher by replacing block cipher components with stream cipher ones: the Trivium whose 288-bit state Exhibit 06 steps, measures with Berlekamp–Massey and attacks without its initialization rounds."
+  },
+  {
+    "label": "Original cube attack",
+    "citation": "I. Dinur, A. Shamir. Cube attacks on tweakable black box polynomials. Advances in Cryptology – EUROCRYPT 2009, Springer, 2009.",
+    "doi": "10.1007/978-3-642-01001-9_16",
+    "catalogId": "EP2008-0385",
+    "checkedUtc": "2026-12-23",
+    "note": "Introduces the cube attack, which tweaks public inputs to solve for secret key bits, and recovers the key of Trivium reduced to 672, 735 and 767 initialization rounds; Exhibit 08 follows its definitions on a tiny toy oracle, not on Trivium."
+  },
+  {
+    "label": "Real-time attack on A5/1",
+    "citation": "A. Biryukov, A. Shamir, D. Wagner. Real time cryptanalysis of A5/1 on a PC. Fast Software Encryption (FSE 2000), Springer, 2001.",
+    "doi": "10.1007/3-540-44706-7_1",
+    "catalogId": "CL14151",
+    "checkedUtc": "2026-12-23",
+    "note": "Describes a real-time attack on the GSM cipher A5/1 that runs on a single PC; Exhibit 09 takes its register and setup terminology from this paper, and its bounded 4,096-state completion is not this attack."
+  },
+  {
+    "label": "Textbook chapter on LFSR stream ciphers",
+    "citation": "A. J. Menezes, P. C. van Oorschot, S. A. Vanstone. Handbook of Applied Cryptography, chapter 6: Stream Ciphers. CRC Press, 1997.",
+    "doi": "10.1201/9781439821916",
+    "checkedUtc": "2026-12-23",
+    "note": "Chapter 6 covers LFSRs, linear complexity, the Berlekamp–Massey algorithm and nonlinear combination generators such as the Geffe generator; the lab's unit tests replay its Example 6.33 trace."
   }
 ]

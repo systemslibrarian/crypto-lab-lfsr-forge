@@ -1,39 +1,115 @@
 {
-  "checkedUtc": "2026-12-21T14:45:06.223777+00:00",
-  "scope": "Bibliographic DOI, author and edition checks for defining constructions and secure-implementation standards. No changes to cryptographic algorithms, attack exercises, hardness estimates or existing research claims; rollout acceptance states unchanged.",
+  "checkedUtc": "2026-12-23",
+  "scope": "Bibliographic DOI, title, author and year checks for the research papers, attack papers and textbook chapter listed in src/reading.json. No changes to cryptographic algorithms, attack exercises, hardness estimates or existing research claims.",
   "records": [
     {
-      "doi": "10.17487/RFC8439",
-      "crossrefDoi": "10.17487/rfc8439",
-      "title": "ChaCha20 and Poly1305 for IETF Protocols",
+      "doi": "10.1109/TIT.1969.1054260",
+      "title": "Shift-register synthesis and BCH decoding",
       "authors": [
-        "Y. Nir",
-        "A. Langley"
+        "James L. Massey"
       ],
-      "year": 2018,
-      "publisher": "RFC Editor",
-      "officialSource": "https://www.rfc-editor.org/info/rfc8439",
-      "crossrefSource": "https://api.crossref.org/works/10.17487/RFC8439",
-      "primaryMetadataSource": "https://www.rfc-editor.org/rfc/rfc8439.txt",
-      "catalogId": "CL18605",
-      "catalogRowAtCheck": 43638,
-      "citation": "Y. Nir, A. Langley. ChaCha20 and Poly1305 for IETF Protocols. RFC 8439, 2018."
+      "year": 1969,
+      "venue": "IEEE Transactions on Information Theory",
+      "citation": "J. L. Massey. Shift-register synthesis and BCH decoding. IEEE Transactions on Information Theory 15(1), 1969.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1109/TIT.1969.1054260"
     },
     {
-      "catalogId": "CL18621",
-      "catalogRowAtCheck": 43654,
-      "doi": "10.6028/NIST.FIPS.180-4",
-      "crossrefDoi": "10.6028/nist.fips.180-4",
-      "title": "Secure hash standard",
+      "doi": "10.1109/TC.1985.1676518",
+      "title": "Decrypting a Class of Stream Ciphers Using Ciphertext Only",
       "authors": [
-        "National Institute of Standards and Technology (US)"
+        "Siegenthaler"
       ],
-      "year": "2015",
-      "publisher": "National Institute of Standards and Technology (U.S.)",
-      "crossrefPages": null,
-      "officialSource": "https://csrc.nist.gov/pubs/fips/180-4/upd1/final",
-      "crossrefSource": "https://api.crossref.org/works/10.6028/NIST.FIPS.180-4",
-      "note": null
+      "year": 1985,
+      "venue": "IEEE Transactions on Computers",
+      "catalogId": "CL27553",
+      "citation": "T. Siegenthaler. Decrypting a class of stream ciphers using ciphertext only. IEEE Transactions on Computers C-34(1), 1985.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1109/TC.1985.1676518"
+    },
+    {
+      "doi": "10.1007/BF02252874",
+      "title": "Fast correlation attacks on certain stream ciphers",
+      "authors": [
+        "Willi Meier",
+        "Othmar Staffelbach"
+      ],
+      "year": 1989,
+      "venue": "Journal of Cryptology",
+      "catalogId": "CL17466",
+      "citation": "W. Meier, O. Staffelbach. Fast correlation attacks on certain stream ciphers. Journal of Cryptology 1(3), 1989.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/BF02252874"
+    },
+    {
+      "doi": "10.1007/3-540-39200-9_21",
+      "title": "Algebraic Attacks on Stream Ciphers with Linear Feedback",
+      "authors": [
+        "Nicolas T. Courtois",
+        "Willi Meier"
+      ],
+      "year": 2003,
+      "venue": "Advances in Cryptology – EUROCRYPT 2003",
+      "catalogId": "CL16342",
+      "citation": "N. T. Courtois, W. Meier. Algebraic attacks on stream ciphers with linear feedback. Advances in Cryptology – EUROCRYPT 2003, Springer, 2003.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/3-540-39200-9_21"
+    },
+    {
+      "doi": "10.1007/11836810_13",
+      "title": "Trivium: A Stream Cipher Construction Inspired by Block Cipher Design Principles",
+      "authors": [
+        "Christophe De Cannière"
+      ],
+      "year": 2006,
+      "venue": "Information Security (ISC 2006)",
+      "catalogId": "CL28257",
+      "citation": "C. De Cannière. Trivium: A stream cipher construction inspired by block cipher design principles. Information Security (ISC 2006), Springer, 2006.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/11836810_13"
+    },
+    {
+      "doi": "10.1007/978-3-642-01001-9_16",
+      "title": "Cube Attacks on Tweakable Black Box Polynomials",
+      "authors": [
+        "Itai Dinur",
+        "Adi Shamir"
+      ],
+      "year": 2009,
+      "venue": "Advances in Cryptology – EUROCRYPT 2009",
+      "catalogId": "EP2008-0385",
+      "citation": "I. Dinur, A. Shamir. Cube attacks on tweakable black box polynomials. Advances in Cryptology – EUROCRYPT 2009, Springer, 2009.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/978-3-642-01001-9_16"
+    },
+    {
+      "doi": "10.1007/3-540-44706-7_1",
+      "title": "Real Time Cryptanalysis of A5/1 on a PC",
+      "authors": [
+        "Alex Biryukov",
+        "Adi Shamir",
+        "David A. Wagner"
+      ],
+      "year": 2001,
+      "venue": "Fast Software Encryption (FSE 2000)",
+      "catalogId": "CL14151",
+      "citation": "A. Biryukov, A. Shamir, D. Wagner. Real time cryptanalysis of A5/1 on a PC. Fast Software Encryption (FSE 2000), Springer, 2001.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/3-540-44706-7_1"
+    },
+    {
+      "doi": "10.1201/9781439821916",
+      "title": "Handbook of Applied Cryptography",
+      "authors": [
+        "Alfred Menezes",
+        "Paul C. van Oorschot",
+        "Scott A. Vanstone"
+      ],
+      "year": 1997,
+      "venue": "CRC Press",
+      "citation": "A. J. Menezes, P. C. van Oorschot, S. A. Vanstone. Handbook of Applied Cryptography, chapter 6: Stream Ciphers. CRC Press, 1997.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1201/9781439821916"
     }
   ]
 }

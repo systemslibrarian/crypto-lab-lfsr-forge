@@ -1,0 +1,8 @@
+[
+  { "id": "drift-key", "title": "Drift Key" },
+  { "id": "air-stream", "title": "Air Stream" },
+  { "id": "noise-to-numbers", "title": "Noise to Numbers" },
+  { "id": "corrupted-oracle", "title": "Corrupted Oracle" },
+  { "id": "chacha20-stream", "title": "ChaCha20 Stream" },
+  { "id": "otp-vault", "title": "OTP Vault" }
+]
