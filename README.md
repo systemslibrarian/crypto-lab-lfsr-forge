@@ -134,12 +134,6 @@ The CI workflow runs unit tests, builds the production bundle, runs the concrete
 
 `node scripts/benchmark-browser.mjs` runs eight independently selected state triples from recorded xorshift seed `0x1f5f2026` in Chromium with a 300-bit capture and the shipped search budget. The [recorded run](docs/benchmark-results.json) on headless Chromium 156 / macOS arm64 recovered and correctly predicted all eight. Seven runs reached the 16-pair cap while still finding the exact triple; this is a budget limit, not a failure. Measured scan times were about 364–401 ms in that environment. These eight cases do not establish a universal recovery rate or a runtime speedup over exhaustive key search.
 
----
-
-*One of the browser demos in the [Crypto Lab](https://crypto-lab.systemslibrarian.dev/) suite.*
-
-*"So whether you eat or drink or whatever you do, do it all for the glory of God." — 1 Corinthians 10:31*
-
 ## Further reading
 
 <!-- BEGIN GENERATED FURTHER READING -->
@@ -171,3 +165,9 @@ The page and this list share `src/reading.json`. Run `npm run reading:write` in 
 - [OTP Vault](https://systemslibrarian.github.io/crypto-lab-otp-vault/)
 
 <!-- END GENERATED RELATED DEMOS -->
+
+---
+
+*One of the browser demos in the [Crypto Lab](https://crypto-lab.systemslibrarian.dev/) suite.*
+
+*"So whether you eat or drink or whatever you do, do it all for the glory of God." — 1 Corinthians 10:31*

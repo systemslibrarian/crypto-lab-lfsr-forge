@@ -1,6 +1,6 @@
-:root{--accent:#f6b556;--bg:#101716;--surface:#192220;--surface-raised:#222d2a;--text:#f3f0e9;--text-dim:#c4d0c9;--text-muted:#adbbb3;--border:#52645d;--alarm:#ffb28f;--good:#a8e3b4;--bad:#ffb1a9;color-scheme:dark;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);line-height:1.56}#app p{margin:.5rem 0 1rem}#app h2,#app h3,#app h4{line-height:1.22}#app a{color:#b4e5db}#app a:hover{color:#fff}#app button,#app textarea{font:inherit}#app button{min-height:44px;max-width:100%;padding:.65rem 1rem;background:var(--accent);color:#20201a;border:1px solid var(--accent);border-radius:7px;font-weight:750;cursor:pointer}#app button:hover{background:#ffd18e}#app button:disabled{background:#4d5954;color:#d0d6d2;border-color:#6b7972;cursor:not-allowed}#app button.secondary{background:#26322e;color:var(--text);border-color:#82948a}#app button.secondary:hover{background:#33433c}#app :focus-visible,.cl-topbar :focus-visible{outline:3px solid #fbd18d;outline-offset:3px}#app [hidden]{display:none!important}.shell{width:min(1180px,calc(100% - 2rem));margin:auto}.cl-hero{display:flex;align-items:flex-start;justify-content:space-between;gap:clamp(1rem,4vw,3rem);flex-wrap:wrap;margin:clamp(1.5rem,4vw,3rem) 0 1.5rem;padding-bottom:1.5rem;border-bottom:1px solid var(--border)}.cl-hero-main{flex:1 1 22rem;min-width:min(100%,20rem)}.cl-hero-title{margin:0;font-size:clamp(1.6rem,3.8vw,2.7rem);font-weight:700;line-height:1.1;letter-spacing:.01em}.cl-hero-sub{margin:.4rem 0 0;color:var(--accent);font-family:ui-monospace,monospace;font-size:clamp(.9rem,1.6vw,1.05rem)}.cl-hero-desc{margin:.55rem 0 0;color:var(--text-dim);max-width:60ch}.cl-hero-why{flex:0 1 min(40%,26rem);min-width:min(100%,15rem);border:1px solid var(--border);border-radius:10px;padding:.85rem 1.05rem;background:#22291f}.cl-hero-why-label{display:block;font-size:.68rem;font-weight:700;letter-spacing:.14em;color:var(--accent)}.cl-hero-why p{margin:.35rem 0 0}.eyebrow,.number,.mono,.bits,.cell-index{font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace}.eyebrow{color:var(--accent);font-size:.72rem;letter-spacing:.15em;font-weight:700}.intro{max-width:85ch;color:var(--text-dim);font-size:1.05rem}.small{font-size:.86rem;color:var(--text-muted)}.muted{color:var(--text-muted)}.journey{display:flex;gap:.45rem;flex-wrap:wrap;margin:1.4rem 0 2rem;padding:.7rem;border:1px solid var(--border);border-radius:9px;background:#131d1a}.journey a{padding:.45rem .8rem;border-radius:6px;text-decoration:none;font-size:.85rem;font-weight:700}.journey a:hover,.journey a:focus{background:#2b3b34}.panel{padding:1rem 0 2.2rem;border-bottom:1px solid var(--border);scroll-margin-top:5rem}.panel-head{display:flex;align-items:flex-start;gap:1rem;margin-bottom:1.2rem}.panel-head h2{font-size:clamp(1.4rem,2.5vw,2rem);margin:0}.panel-head p{color:var(--text-dim);margin:.25rem 0}.number{color:var(--accent);border:1px solid var(--accent);padding:.3rem .5rem;border-radius:4px;line-height:1.2;font-weight:700}.card{padding:clamp(1rem,2.5vw,1.5rem);background:var(--surface);border:1px solid var(--border);border-radius:10px;margin:1rem 0}.card h3{margin:0 0 .8rem;font-size:1.12rem}.actions,.step-controls{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem;margin:1rem 0}.register{display:flex;gap:.4rem;flex-wrap:wrap;margin:.8rem 0}.cell{width:58px;height:68px;display:flex;flex-direction:column;align-items:center;justify-content:center;border:2px solid var(--accent);border-radius:7px;background:#302f24}.cell strong{font-family:ui-monospace,monospace;font-size:1.45rem;line-height:1}.cell-index{font-size:.68rem;color:var(--text-dim)}.register-group{display:flex;flex-wrap:wrap;gap:.6rem}.register-group>div{padding:.6rem;border:1px solid var(--border);background:var(--surface-raised);border-radius:5px}.register-group code{display:block;color:var(--accent)}.bits{display:block;max-width:100%;overflow-wrap:anywhere;word-break:break-all;font-family:ui-monospace,monospace;letter-spacing:.09em;line-height:1.7;color:#e6d5ab}.mono{overflow-wrap:anywhere;font-size:.9rem}details{margin:.7rem 0}summary{cursor:pointer;color:#d7e7dc;font-weight:700}summary:hover{text-decoration:underline}#app textarea{width:100%;padding:.65rem;background:#101b18;color:var(--text);border:1px solid #9daf9f;border-radius:6px;resize:vertical}#app label{display:block;margin:.4rem 0;font-weight:700}.error{color:var(--bad)}.chart{height:120px;display:flex;align-items:flex-end;gap:1px;padding:.5rem 0;border-bottom:1px solid #9dab9d;overflow-x:auto;background:linear-gradient(to bottom,transparent 49%,#53625a 50%,transparent 51%)}.bar{display:block;flex:1 0 3px;max-width:12px;min-width:3px;background:#71b9a8}.bar.selected{background:var(--accent)}.empty-chart{align-self:center}.trace-card{padding:.75rem 1rem;border-left:3px solid var(--accent);background:#222e29;border-radius:3px;margin:.8rem 0}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.83rem}th,td{padding:.4rem .5rem;text-align:left;border-bottom:1px solid var(--border);white-space:nowrap}thead{background:#28352f}caption{text-align:left;color:var(--text-dim);margin:.4rem 0}.verdict{padding:.75rem 1rem;margin:.8rem 0;border-radius:6px;border:1px solid #8b9e90;background:#24302a}.verdict strong{display:block;font-size:.83rem;letter-spacing:.06em}.verdict p{margin:.3rem 0 0!important}.verdict.alarm{border-color:#e8a180;background:#382a26;color:#ffd3b4}.verdict.failure{border-color:#e5a6a0;background:#382a2a;color:#ffd2cd}.verdict.neutral{border-color:#96afa3;color:#dbede2}.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;margin:.7rem 0}.compare>div{padding:.7rem;background:#111b18;border:1px solid var(--border);border-radius:6px}.compare span{display:block;font-size:.76rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-dim)}.two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.two-col h4{margin:.8rem 0 .3rem}.negative-claim{padding:1rem;margin:1rem 0;border:2px solid #ffa47d;background:#3b2823;border-radius:7px;color:#ffdcc8}.negative-claim strong{letter-spacing:.06em}.afterword{padding:2rem 0;max-width:85ch}.afterword li{margin:.4rem 0}.scripture-footer{padding:2.5rem 0 3rem;color:var(--text-muted);font-size:.82rem;text-align:center;border-top:1px solid var(--border)}
-@media(max-width:640px){.cl-hero{flex-direction:column}.cl-hero-main{flex-basis:auto;min-width:0}.cl-hero-why{flex-basis:auto;width:100%}.compare,.two-col{grid-template-columns:1fr}.shell{width:min(100% - 1.2rem,1180px)}.card{padding:1rem}.journey{gap:.1rem}.journey a{font-size:.78rem;padding:.45rem}}
+:root{--accent:#f6b556;--bg:#101716;--surface:#192220;--surface-raised:#222d2a;--text:#f3f0e9;--text-dim:#c4d0c9;--text-muted:#adbbb3;--border:#52645d;--control-border:#82948a;--alarm:#ffb28f;--good:#a8e3b4;--bad:#ffb1a9;color-scheme:dark;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);line-height:1.56}#app p{margin:.5rem 0 1rem}#app h2,#app h3,#app h4{line-height:1.22}#app a{color:#b4e5db}#app a:hover{color:#fff}#app button,#app textarea{font:inherit}#app button{min-height:44px;max-width:100%;padding:.65rem 1rem;background:var(--accent);color:#20201a;border:1px solid var(--accent);border-radius:7px;font-weight:750;cursor:pointer}#app button:hover{background:#ffd18e}#app button:disabled{background:#4d5954;color:#d0d6d2;border-color:#6b7972;cursor:not-allowed}#app button.secondary{background:#26322e;color:var(--text);border-color:#82948a}#app button.secondary:hover{background:#33433c}#app :focus-visible,.cl-topbar :focus-visible{outline:3px solid #fbd18d;outline-offset:3px}#app [hidden]{display:none!important}.page-column{width:min(1180px,calc(100% - 2rem));margin:auto}.cl-hero{display:flex;align-items:flex-start;justify-content:space-between;gap:clamp(1rem,4vw,3rem);flex-wrap:wrap;margin:clamp(1.5rem,4vw,3rem) 0 1.5rem;padding-bottom:1.5rem;border-bottom:1px solid var(--border)}.cl-hero-main{flex:1 1 22rem;min-width:min(100%,20rem)}.cl-hero-title{margin:0;font-size:clamp(1.6rem,3.8vw,2.7rem);font-weight:700;line-height:1.1;letter-spacing:.01em}.cl-hero-sub{margin:.4rem 0 0;color:var(--accent);font-family:ui-monospace,monospace;font-size:clamp(.9rem,1.6vw,1.05rem)}.cl-hero-desc{margin:.55rem 0 0;color:var(--text-dim);max-width:60ch}.cl-hero-why{flex:0 1 min(40%,26rem);min-width:min(100%,15rem);border:1px solid var(--border);border-radius:10px;padding:.85rem 1.05rem;background:#22291f}.cl-hero-why-label{display:block;font-size:.68rem;font-weight:700;letter-spacing:.14em;color:var(--accent)}.cl-hero-why p{margin:.35rem 0 0}.number,.mono,.bits,.cell-index{font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace}.intro{max-width:85ch;color:var(--text-dim);font-size:1.05rem}.small{font-size:.86rem;color:var(--text-muted)}.muted{color:var(--text-muted)}.panel{padding:1rem 0 2.2rem;border-bottom:1px solid var(--border);scroll-margin-top:5rem}.panel-head{display:flex;align-items:flex-start;gap:1rem;margin-bottom:1.2rem}.panel-head h2{font-size:clamp(1.4rem,2.5vw,2rem);margin:0}.panel-head p{color:var(--text-dim);margin:.25rem 0}.number{color:var(--accent);border:1px solid var(--accent);padding:.3rem .5rem;border-radius:4px;line-height:1.2;font-weight:700}.card{padding:clamp(1rem,2.5vw,1.5rem);background:var(--surface);border:1px solid var(--border);border-radius:10px;margin:1rem 0}.card h3{margin:0 0 .8rem;font-size:1.12rem}.actions,.step-controls{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem;margin:1rem 0}.register{display:flex;gap:.4rem;flex-wrap:wrap;margin:.8rem 0}.cell{width:58px;height:68px;display:flex;flex-direction:column;align-items:center;justify-content:center;border:2px solid var(--accent);border-radius:7px;background:#302f24}.cell strong{font-family:ui-monospace,monospace;font-size:1.45rem;line-height:1}.cell-index{font-size:.68rem;color:var(--text-dim)}.register-group{display:flex;flex-wrap:wrap;gap:.6rem}.register-group>div{padding:.6rem;border:1px solid var(--border);background:var(--surface-raised);border-radius:5px}.register-group code{display:block;color:var(--accent)}.bits{display:block;max-width:100%;overflow-wrap:anywhere;word-break:break-all;font-family:ui-monospace,monospace;letter-spacing:.09em;line-height:1.7;color:#e6d5ab}.mono{overflow-wrap:anywhere;font-size:.9rem}details{margin:.7rem 0}summary{cursor:pointer;color:#d7e7dc;font-weight:700}summary:hover{text-decoration:underline}#app textarea{width:100%;padding:.65rem;background:#101b18;color:var(--text);border:1px solid #9daf9f;border-radius:6px;resize:vertical}#app label{display:block;margin:.4rem 0;font-weight:700}.error{color:var(--bad)}.chart{height:120px;display:flex;align-items:flex-end;gap:1px;padding:.5rem 0;border-bottom:1px solid #9dab9d;overflow-x:auto;background:linear-gradient(to bottom,transparent 49%,#53625a 50%,transparent 51%)}.bar{display:block;flex:1 0 3px;max-width:12px;min-width:3px;background:#71b9a8}.bar.selected{background:var(--accent)}.empty-chart{align-self:center}.trace-card{padding:.75rem 1rem;border-left:3px solid var(--accent);background:#222e29;border-radius:3px;margin:.8rem 0}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.83rem}th,td{padding:.4rem .5rem;text-align:left;border-bottom:1px solid var(--border);white-space:nowrap}thead{background:#28352f}caption{text-align:left;color:var(--text-dim);margin:.4rem 0}.verdict{padding:.75rem 1rem;margin:.8rem 0;border-radius:6px;border:1px solid #8b9e90;background:#24302a}.verdict strong{display:block;font-size:.83rem;letter-spacing:.06em}.verdict p{margin:.3rem 0 0!important}.verdict.alarm{border-color:#e8a180;background:#382a26;color:#ffd3b4}.verdict.failure{border-color:#e5a6a0;background:#382a2a;color:#ffd2cd}.verdict.neutral{border-color:#96afa3;color:#dbede2}.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;margin:.7rem 0}.compare>div{padding:.7rem;background:#111b18;border:1px solid var(--border);border-radius:6px}.compare span{display:block;font-size:.76rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-dim)}.two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.two-col h4{margin:.8rem 0 .3rem}.negative-claim{padding:1rem;margin:1rem 0;border:2px solid #ffa47d;background:#3b2823;border-radius:7px;color:#ffdcc8}.negative-claim strong{letter-spacing:.06em}.afterword{padding:2rem 0;max-width:85ch}.afterword li{margin:.4rem 0}
+@media(max-width:640px){.cl-hero{flex-direction:column}.cl-hero-main{flex-basis:auto;min-width:0}.cl-hero-why{flex-basis:auto;width:100%}.compare,.two-col{grid-template-columns:1fr}.page-column{width:min(100% - 1.2rem,1180px)}.card{padding:1rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .verdict.good{border-color:#a8e3b4;background:#203628;color:#d6f6da}
 
@@ -30,10 +30,6 @@
 #panel-a51 .card,#panel-a51 .verdict{min-width:0;overflow-wrap:anywhere}#panel-a51 fieldset{min-width:0;border:1px solid #82948a;border-radius:6px}#panel-a51 input[type=checkbox]{width:20px;height:20px;accent-color:#f6b556;vertical-align:middle;margin-right:.35rem}.a51-choice{display:flex;flex-wrap:wrap;gap:.5rem 1rem}.a51-choice label{font-weight:500}.a51-mask{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;margin:1rem 0}.a51-mask p{min-width:0;padding:.7rem;background:#111b18;border:1px solid var(--border);border-radius:6px}.a51-mask strong,.a51-mask span{display:block}.a51-mask span{color:var(--text-muted);font-size:.8rem}.a51-counts-wrap{max-width:28rem;max-height:16rem;overflow:auto}#panel-a51 td,#panel-a51 th{white-space:normal}
 @media(max-width:640px){.a51-mask{grid-template-columns:1fr}.a51-choice{display:grid;grid-template-columns:1fr}.a51-counts-wrap{max-width:none}}
 
-/* The footer stands after Further reading, outside .shell. It keeps the width that .shell gave it. */
-body>.scripture-footer{width:min(1180px,calc(100% - 2rem));margin:auto}body>.scripture-footer p{margin:.5rem 0 1rem}
-@media(max-width:640px){body>.scripture-footer{width:min(100% - 1.2rem,1180px)}}
-
 /* Student Challenge. The shared panel brings its own stylesheet and reads these --student-* names. */
 .challenge-callout{margin:0 0 1.5rem;padding:.85rem 1.05rem;border:1px solid var(--accent);border-radius:10px;background:#2b2a1d}
 #app .challenge-callout a{color:var(--text);font-weight:700}
@@ -47,22 +43,107 @@ body>.scripture-footer{width:min(1180px,calc(100% - 2rem));margin:auto}body>.scr
   --student-warning:var(--accent);--student-warning-bg:#302f24;
   --student-alarm:var(--bad);--student-alarm-bg:#382a2a;--student-alarm-ink:#ffd2cd;
   --student-display:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-  width:calc(100% - 2rem);max-width:1100px;margin:1.5rem auto;padding:1rem;border:1px solid var(--border);border-radius:12px;scroll-margin-top:5rem
+  margin:1.5rem 0;padding:1rem;border:1px solid var(--border);border-radius:12px;scroll-margin-top:5rem
 }
 
-#further-reading, #further-reading * { box-sizing: border-box; }
-#further-reading {
-  width: calc(100% - 2rem);
-  max-width: 1100px;
-  margin: 1.5rem auto;
-  padding: 1rem;
-  border: 1px solid var(--border);
-  border-radius: 12px;
+/* The exhibit strip: one numbered cell per exhibit, Challenge last. --strip-line is the control-border colour
+   (#82948a: 5.7:1 on the page, 5.1:1 on a cell, 4.3:1 on a hovered cell). */
+.exhibit-strip { --strip-line: var(--control-border, var(--border-strong, var(--border))); margin: 1.25rem 0; }
+.exhibit-strip > ol,
+.exhibit-strip[role="tablist"] {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 0;
+  padding: 0;
+  list-style: none;
+  border-right: 1px solid var(--strip-line);
+  border-bottom: 1px solid var(--strip-line);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.exhibit-strip > ol { margin: 0; }
+.exhibit-strip > ol > li { display: flex; }
+.exhibit-strip-item {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  min-height: 3.25rem;
+  margin: 0;
+  padding: .65rem .7rem;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  box-shadow: inset 1px 1px 0 var(--strip-line);
   background: var(--surface);
   color: var(--text);
-  overflow-wrap: anywhere;
+  font: inherit;
+  font-size: .8rem;
+  line-height: 1.25;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
 }
-#further-reading h2 { margin-top: 0; }
-#further-reading ul { padding-left: 1.25rem; list-style: disc; }
-#further-reading li + li { margin-top: 0.9rem; }
-#further-reading a { color: var(--text); text-decoration: underline; text-underline-offset: 0.12em; }
+.exhibit-strip-num { display: block; margin-bottom: .2rem; color: var(--text-dim); font-size: .68rem; letter-spacing: .08em; }
+.exhibit-strip-item:hover { background: color-mix(in srgb, var(--accent) 8%, var(--surface)); }
+.exhibit-strip-item:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.exhibit-strip-item[aria-selected="true"],
+.exhibit-strip-item[aria-current="true"] { border-bottom-color: var(--accent); }
+.exhibit-strip-item[aria-selected="true"] .exhibit-strip-num { color: var(--accent); }
+/* The #app link colour and outer focus ring would otherwise win over the strip's own. */
+#app .exhibit-strip-item { color: var(--text); }
+#app .exhibit-strip-item:focus-visible { outline-offset: -3px; }
+@media (min-width: 761px) and (max-width: 1100px) {
+  /* Ten cells do not fit one row here: two rows of five. */
+  .exhibit-strip > ol { grid-auto-flow: row; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .exhibit-strip > ol,
+  .exhibit-strip[role="tablist"] { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  /* An odd last cell takes the whole row. */
+  .exhibit-strip > ol > li:last-child:nth-child(odd),
+  .exhibit-strip[role="tablist"] > .exhibit-strip-item:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+
+/* The end of the page: Further reading, Related demos and the verse share .page-column with <main> and the Challenge. */
+/* A closed <details> in the Challenge shows nothing, but Chromium still lays its contents out: the folded worked
+   solution would reach below the verse at 1280 px. display:none takes the folded contents out of layout as well. */
+#challenge details:not([open]) > :not(summary) { display: none; }
+
+#further-reading,
+.related-demos,
+.scripture-footer { box-sizing: border-box; }
+#further-reading {
+  margin: 2.5rem 0 1.5rem;
+  padding: 1.25rem 1.25rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+}
+#further-reading h2,
+.related-demos h2 { margin: 0 0 .5rem; font-size: 1.3rem; line-height: 1.3; }
+#further-reading > p { margin: 0 0 .85rem; color: var(--text-dim); line-height: 1.55; }
+#further-reading ul { display: grid; gap: .65rem; margin: 0; padding-left: 1.25rem; }
+#further-reading li { line-height: 1.55; overflow-wrap: anywhere; }
+#further-reading a { color: var(--text); text-decoration: underline; text-underline-offset: .12em; }
+.related-demos { margin: 0 0 1.5rem; }
+.related-demos ul { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; padding: 0; list-style: none; }
+.related-demos a {
+  display: inline-block;
+  padding: .4rem .75rem;
+  border: 1px solid var(--control-border);
+  border-radius: 999px;
+  color: var(--accent);
+  text-decoration: none;
+}
+.related-demos a:hover,
+.related-demos a:focus-visible { border-color: var(--accent); text-decoration: underline; }
+#further-reading a:focus-visible,
+.related-demos a:focus-visible { outline: 3px solid #fbd18d; outline-offset: 3px; }
+.scripture-footer { margin: 0; padding: 1.25rem 0 2.5rem; border-top: 1px solid var(--border); color: var(--text-dim); font-size: .82rem; text-align: center; }
+.scripture-footer p { margin: .35rem 0; line-height: 1.55; }
+@media (max-width: 480px) {
+  #further-reading { padding: 1rem .9rem .85rem; }
+}
