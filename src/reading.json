@@ -12,7 +12,7 @@
     "doi": "10.1109/TC.1985.1676518",
     "catalogId": "CL27553",
     "checkedUtc": "2026-12-23",
-    "note": "Shows that a correlation between a nonlinear combiner's output and its registers cuts the number of trials needed to break it, and concludes that they must be uncorrelated: the idea behind the Geffe state recovery in Exhibit 05 and the second Challenge exercise."
+    "note": "Shows that a correlation between a nonlinear combiner's output and its registers cuts the number of trials needed to break it, and concludes that they should be uncorrelated: the idea behind the Geffe state recovery in Exhibit 05 and the second Challenge exercise."
   },
   {
     "label": "Fast correlation attacks",
@@ -20,7 +20,7 @@
     "doi": "10.1007/BF02252874",
     "catalogId": "CL17466",
     "checkedUtc": "2026-12-23",
-    "note": "Introduces fast correlation attacks on register-based stream ciphers; Exhibit 07's scans try every state of tiny registers instead and make no claim about these faster attacks."
+    "note": "Presents the fast correlation attacks named in its title; Exhibit 07's scans instead try every state of tiny registers and make no claim about these faster attacks."
   },
   {
     "label": "Algebraic attacks on register-based stream ciphers",
