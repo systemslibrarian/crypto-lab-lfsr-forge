@@ -811,3 +811,10 @@ test('A5/1 cancellation, changed evidence, malformed replies, and pagehide retir
   expect(await page.evaluate(() => (window as any).__a51Terminated)).toBeGreaterThanOrEqual(7)
   expect(pageErrors).toEqual([])
 })
+
+test('the page says which exhibits prepare a student for the Challenge', async ({ page }) => {
+  await boot(page)
+  const route = page.locator('nav.exhibit-strip + p')
+  await expect(route).toBeVisible()
+  await expect(route).toHaveText('First visit? Exhibits 01 to 05 prepare you for the Challenge. Exhibits 06 to 09 cover further topics that you can leave for later.')
+})
